@@ -1,0 +1,19 @@
+# Core
+numpy
+pandas
+pillow
+
+# Deep learning
+tensorflow>=2.12        # VGG, ResNet, DenseNet (Keras)
+torch>=2.0              # EfficientNet-B0, MobileNetV1, ViT
+torchvision>=0.15
+
+# Training utilities & evaluation
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+
+# Notebooks (not needed on Google Colab)
+jupyter
